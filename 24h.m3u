@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="24h" tvg-logo="https://i.imgur.com/ZKR2jKr.png" tvg-id="24h.es" tvg-chno="7-" tvg-country="ES" group-title="Noticias",24h
+#EXTINF:-1 tvg-name="24h" tvg-logo="https://i.imgur.com/ZKR2jKr.png" tvg-id="24h.es" tvg-chno="7" tvg-country="ES" group-title="Noticias",24h
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
